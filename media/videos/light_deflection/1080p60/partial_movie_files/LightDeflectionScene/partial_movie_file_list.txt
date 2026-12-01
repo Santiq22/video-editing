@@ -1,0 +1,2 @@
+# This file records the segment order used by Manim.
+file 'file:/home/scollazo/projects/video-editing/media/videos/light_deflection/1080p60/partial_movie_files/LightDeflectionScene/uncached_00000.mov'
